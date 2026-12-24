@@ -218,6 +218,7 @@ a { color: inherit; }
 .facts div + div { margin-top: 0.75rem; }
 .facts dt { font-size: 0.78rem; color: var(--muted); }
 .facts dd { margin: 0.08rem 0 0; }
+.sample { margin-top: 0.6rem; }
 
 .plain { margin: 0; padding-left: 1.1rem; }
 .plain li { margin: 0.28rem 0; }
@@ -533,6 +534,60 @@ a { color: inherit; }
       </ul>
     </section>
     <section class="block">
+      <h2 class="sec-label">Before and after</h2>
+      <p class="notice">Sample for illustration. The product (an insulated bottle) and its text are fictional, and the AI draft was written to show typical errors. It is not client work.</p>
+
+      <article class="work">
+        <h3 class="work-title">Care instructions <span class="badge badge-adult">Serious error</span></h3>
+        <dl class="facts sample">
+          <div><dt>Japanese</dt><dd lang="ja">パッキンは取り外して丸洗いできます。食洗機には対応していません。</dd></div>
+          <div><dt>AI draft</dt><dd lang="zh-Hant">包裝可以拆下整個清洗。支持洗碗機。</dd></div>
+          <div><dt>Corrected</dt><dd lang="zh-Hant"><strong>墊圈可拆下，整個清洗。不可使用洗碗機。</strong></dd></div>
+          <div><dt>Why</dt><dd>The draft turns the gasket (パッキン) into “packaging” and says the bottle is dishwasher-safe, the opposite of the Japanese. This could lead to damaged products and complaints.</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">Tagline</h3>
+        <dl class="facts sample">
+          <div><dt>Japanese</dt><dd lang="ja">いつもの一杯を、もっと気軽に。</dd></div>
+          <div><dt>AI draft</dt><dd lang="zh-Hant">將平常的一杯，變得更加輕鬆。</dd></div>
+          <div><dt>Corrected</dt><dd lang="zh-Hant"><strong>平常那一杯，喝得更隨興。</strong></dd></div>
+          <div><dt>Why</dt><dd>The draft follows Japanese word order and does not read like a tagline.</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">Lid</h3>
+        <dl class="facts sample">
+          <div><dt>Japanese</dt><dd lang="ja">片手でさっと開けられるワンタッチ式のふた。バッグの中で倒れても、ロックをかけておけば安心です。</dd></div>
+          <div><dt>AI draft</dt><dd lang="zh-Hant">單手即可快速打開的一鍵式蓋子。即使在包裡倒下，只要上鎖就安心了。</dd></div>
+          <div><dt>Corrected</dt><dd lang="zh-Hant"><strong>一鍵式杯蓋，單手就能輕鬆打開。只要扣上安全鎖，在包包裡倒了也安心。</strong></dd></div>
+          <div><dt>Why</dt><dd>Reordered and reworded to read naturally. The Japanese does not promise a leak-proof lid, so the Chinese does not either.</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">Color</h3>
+        <dl class="facts sample">
+          <div><dt>Japanese</dt><dd lang="ja">本体の色は、お使いのモニターにより実物と異なって見える場合がございます。</dd></div>
+          <div><dt>AI draft</dt><dd lang="zh-Hant">本體的顏色，根據您使用的屏幕，可能會與實物看起來不同。</dd></div>
+          <div><dt>Corrected</dt><dd lang="zh-Hant"><strong>產品顏色可能因螢幕顯示而與實品有所差異。</strong></dd></div>
+          <div><dt>Why</dt><dd>屏幕 is mainland Chinese usage for “screen”; Taiwan uses 螢幕.</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">Availability</h3>
+        <dl class="facts sample">
+          <div><dt>Japanese</dt><dd lang="ja">在庫がなくなり次第、販売を終了させていただきます。あらかじめご了承ください。</dd></div>
+          <div><dt>AI draft</dt><dd lang="zh-Hant">庫存用完後將讓我們結束銷售。請事先諒解。</dd></div>
+          <div><dt>Corrected</dt><dd lang="zh-Hant"><strong>數量有限，售完為止，敬請見諒。</strong></dd></div>
+          <div><dt>Why</dt><dd>The draft translates the polite form させていただく literally. Replaced with the phrasing Taiwanese online shops use.</dd></div>
+        </dl>
+      </article>
+    </section>
+    <section class="block">
       <h2 class="sec-label">Pricing</h2>
       <dl class="facts">
         <div><dt>Check</dt><dd>¥3 per Japanese character. Errors, terms and Taiwan usage corrected.</dd></div>
@@ -772,6 +827,60 @@ a { color: inherit; }
       </ul>
     </section>
     <section class="block">
+      <h2 class="sec-label">修正例</h2>
+      <p class="notice">説明用のサンプルです。商品（保温ボトル）と文章は架空のもので、AI訳はよくある誤りを示すために作成しました。実際の案件ではありません。</p>
+
+      <article class="work">
+        <h3 class="work-title">お手入れ方法 <span class="badge badge-adult">重大な誤訳</span></h3>
+        <dl class="facts sample">
+          <div><dt>日本語原文</dt><dd lang="ja">パッキンは取り外して丸洗いできます。食洗機には対応していません。</dd></div>
+          <div><dt>AI訳</dt><dd lang="zh-Hant">包裝可以拆下整個清洗。支持洗碗機。</dd></div>
+          <div><dt>修正後</dt><dd lang="zh-Hant"><strong>墊圈可拆下，整個清洗。不可使用洗碗機。</strong></dd></div>
+          <div><dt>修正理由</dt><dd>「パッキン」が「包装」と訳され、食洗機は「対応していません」が「対応している」と逆の意味になっています。商品の破損やクレームにつながりかねない誤りです。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">キャッチコピー</h3>
+        <dl class="facts sample">
+          <div><dt>日本語原文</dt><dd lang="ja">いつもの一杯を、もっと気軽に。</dd></div>
+          <div><dt>AI訳</dt><dd lang="zh-Hant">將平常的一杯，變得更加輕鬆。</dd></div>
+          <div><dt>修正後</dt><dd lang="zh-Hant"><strong>平常那一杯，喝得更隨興。</strong></dd></div>
+          <div><dt>修正理由</dt><dd>日本語の語順をなぞった直訳で、キャッチコピーとして読めません。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">ふた</h3>
+        <dl class="facts sample">
+          <div><dt>日本語原文</dt><dd lang="ja">片手でさっと開けられるワンタッチ式のふた。バッグの中で倒れても、ロックをかけておけば安心です。</dd></div>
+          <div><dt>AI訳</dt><dd lang="zh-Hant">單手即可快速打開的一鍵式蓋子。即使在包裡倒下，只要上鎖就安心了。</dd></div>
+          <div><dt>修正後</dt><dd lang="zh-Hant"><strong>一鍵式杯蓋，單手就能輕鬆打開。只要扣上安全鎖，在包包裡倒了也安心。</strong></dd></div>
+          <div><dt>修正理由</dt><dd>語順と言葉選びを自然に直しました。原文は「漏れない」とまでは書いていないため、訳文でも補っていません。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">色</h3>
+        <dl class="facts sample">
+          <div><dt>日本語原文</dt><dd lang="ja">本体の色は、お使いのモニターにより実物と異なって見える場合がございます。</dd></div>
+          <div><dt>AI訳</dt><dd lang="zh-Hant">本體的顏色，根據您使用的屏幕，可能會與實物看起來不同。</dd></div>
+          <div><dt>修正後</dt><dd lang="zh-Hant"><strong>產品顏色可能因螢幕顯示而與實品有所差異。</strong></dd></div>
+          <div><dt>修正理由</dt><dd>「屏幕」は中国大陸の用語です。台湾では「螢幕」を使います。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">販売終了</h3>
+        <dl class="facts sample">
+          <div><dt>日本語原文</dt><dd lang="ja">在庫がなくなり次第、販売を終了させていただきます。あらかじめご了承ください。</dd></div>
+          <div><dt>AI訳</dt><dd lang="zh-Hant">庫存用完後將讓我們結束銷售。請事先諒解。</dd></div>
+          <div><dt>修正後</dt><dd lang="zh-Hant"><strong>數量有限，售完為止，敬請見諒。</strong></dd></div>
+          <div><dt>修正理由</dt><dd>「させていただく」が字面どおりに訳されています。台湾の通販で使われる定型表現に直しました。</dd></div>
+        </dl>
+      </article>
+    </section>
+    <section class="block">
       <h2 class="sec-label">料金</h2>
       <dl class="facts">
         <div><dt>チェック</dt><dd>日本語1文字 3円。誤訳、用語、台湾で使わない表現を修正します。</dd></div>
@@ -1009,6 +1118,60 @@ a { color: inherit; }
         <li>術語、專有名詞、文體與角色口吻是否一致</li>
         <li>生硬的直譯句</li>
       </ul>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">審校範例</h2>
+      <p class="notice">此為說明用範例。商品（保溫瓶）與文案皆為虛構，AI 譯文是為了呈現常見錯誤而撰寫，並非實際案件。</p>
+
+      <article class="work">
+        <h3 class="work-title">清潔方式 <span class="badge badge-adult">重大誤譯</span></h3>
+        <dl class="facts sample">
+          <div><dt>日文原文</dt><dd lang="ja">パッキンは取り外して丸洗いできます。食洗機には対応していません。</dd></div>
+          <div><dt>AI 譯文</dt><dd lang="zh-Hant">包裝可以拆下整個清洗。支持洗碗機。</dd></div>
+          <div><dt>修改後</dt><dd lang="zh-Hant"><strong>墊圈可拆下，整個清洗。不可使用洗碗機。</strong></dd></div>
+          <div><dt>修改理由</dt><dd>「パッキン」（墊圈）誤譯為包裝，「不可使用洗碗機」也譯成相反的意思，可能造成商品損壞與客訴。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">標語</h3>
+        <dl class="facts sample">
+          <div><dt>日文原文</dt><dd lang="ja">いつもの一杯を、もっと気軽に。</dd></div>
+          <div><dt>AI 譯文</dt><dd lang="zh-Hant">將平常的一杯，變得更加輕鬆。</dd></div>
+          <div><dt>修改後</dt><dd lang="zh-Hant"><strong>平常那一杯，喝得更隨興。</strong></dd></div>
+          <div><dt>修改理由</dt><dd>照日文語序直譯，讀起來不像標語。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">杯蓋</h3>
+        <dl class="facts sample">
+          <div><dt>日文原文</dt><dd lang="ja">片手でさっと開けられるワンタッチ式のふた。バッグの中で倒れても、ロックをかけておけば安心です。</dd></div>
+          <div><dt>AI 譯文</dt><dd lang="zh-Hant">單手即可快速打開的一鍵式蓋子。即使在包裡倒下，只要上鎖就安心了。</dd></div>
+          <div><dt>修改後</dt><dd lang="zh-Hant"><strong>一鍵式杯蓋，單手就能輕鬆打開。只要扣上安全鎖，在包包裡倒了也安心。</strong></dd></div>
+          <div><dt>修改理由</dt><dd>調整語序與用詞。原文並未保證不漏水，因此譯文也不添加。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">顏色</h3>
+        <dl class="facts sample">
+          <div><dt>日文原文</dt><dd lang="ja">本体の色は、お使いのモニターにより実物と異なって見える場合がございます。</dd></div>
+          <div><dt>AI 譯文</dt><dd lang="zh-Hant">本體的顏色，根據您使用的屏幕，可能會與實物看起來不同。</dd></div>
+          <div><dt>修改後</dt><dd lang="zh-Hant"><strong>產品顏色可能因螢幕顯示而與實品有所差異。</strong></dd></div>
+          <div><dt>修改理由</dt><dd>「屏幕」是中國用語，台灣使用「螢幕」。</dd></div>
+        </dl>
+      </article>
+
+      <article class="work">
+        <h3 class="work-title">販售</h3>
+        <dl class="facts sample">
+          <div><dt>日文原文</dt><dd lang="ja">在庫がなくなり次第、販売を終了させていただきます。あらかじめご了承ください。</dd></div>
+          <div><dt>AI 譯文</dt><dd lang="zh-Hant">庫存用完後將讓我們結束銷售。請事先諒解。</dd></div>
+          <div><dt>修改後</dt><dd lang="zh-Hant"><strong>數量有限，售完為止，敬請見諒。</strong></dd></div>
+          <div><dt>修改理由</dt><dd>把敬語「させていただく」照字面譯出，改為台灣電商的慣用說法。</dd></div>
+        </dl>
+      </article>
     </section>
     <section class="block">
       <h2 class="sec-label">費用</h2>
