@@ -192,7 +192,7 @@ a { color: inherit; }
   .main-col { grid-area: main; }
   .side { grid-area: side; }
 }
-.view[data-view="portfolio"] { max-width: 42rem; }
+.view[data-view="portfolio"], .view[data-view="services"] { max-width: 42rem; }
 
 .sec-label {
   margin: 0 0 0.7rem;
@@ -303,6 +303,7 @@ a { color: inherit; }
     <nav class="views" role="tablist" data-label-en="Section" data-label-ja="表示" data-label-zh="頁面" aria-label="Section">
       <button type="button" class="view-btn is-active" role="tab" id="tab-resume" data-set-view="resume" aria-selected="true" tabindex="0" data-label-en="Resume" data-label-ja="経歴" data-label-zh="經歷">Resume</button>
       <button type="button" class="view-btn" role="tab" id="tab-portfolio" data-set-view="portfolio" aria-selected="false" tabindex="-1" data-label-en="Portfolio" data-label-ja="作品集" data-label-zh="作品集">Portfolio</button>
+      <button type="button" class="view-btn" role="tab" id="tab-services" data-set-view="services" aria-selected="false" tabindex="-1" data-label-en="Services" data-label-ja="サービス" data-label-zh="服務">Services</button>
     </nav>
     <nav class="langs" role="radiogroup" data-label-en="Language" data-label-ja="言語" data-label-zh="語言" aria-label="Language">
       <button type="button" class="lang-btn is-active" role="radio" data-set-lang="en" aria-checked="true" tabindex="0">EN</button>
@@ -505,6 +506,52 @@ a { color: inherit; }
       </ul>
     </section>
   </div>
+
+  <div class="view" id="en-services" role="tabpanel" aria-labelledby="tab-services" data-view="services" hidden>
+    <section>
+      <h2 class="sec-label">Service</h2>
+      <h3 class="work-title">Traditional Chinese review of AI translations</h3>
+      <p class="work-spec">Japanese → Traditional Chinese (Taiwan)</p>
+      <p class="sample-flag">You have a Chinese version made with AI or machine translation, but nobody in-house can tell whether it is good enough to publish. I check it against the Japanese and turn it into Chinese that reads naturally in Taiwan.</p>
+    </section>
+
+    <section class="block">
+      <h2 class="sec-label">Suited to</h2>
+      <ul class="plain">
+        <li>Websites, product pages and announcements for readers in Taiwan</li>
+        <li>Game, manga and app text</li>
+        <li>Manuals and business documents, including semiconductor and construction material</li>
+      </ul>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">What I check</h2>
+      <ul class="plain">
+        <li>Mistranslations, omissions and additions, compared with the Japanese</li>
+        <li>Mainland Chinese vocabulary and converted-character errors that look out of place in Taiwan</li>
+        <li>Consistency of terms, names, tone and character voice</li>
+        <li>Stiff or literal phrasing that gives away a machine translation</li>
+      </ul>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">Pricing</h2>
+      <dl class="facts">
+        <div><dt>Check</dt><dd>¥3 per Japanese character. Errors, terms and Taiwan usage corrected.</dd></div>
+        <div><dt>Full edit</dt><dd>¥5 per Japanese character. Everything in Check, plus rewriting for tone and flow.</dd></div>
+        <div><dt>Minimum</dt><dd>¥5,000 per job. Prices are totals; no tax is added.</dd></div>
+      </dl>
+      <p class="work-note">If the AI draft is too rough to edit, I will say so before starting and quote for a new translation instead.</p>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">How it works</h2>
+      <ol class="plain">
+        <li>Email the Japanese, the Chinese draft, and where it will be used.</li>
+        <li>I reply with a price and delivery date. Work starts once you agree.</li>
+        <li>You receive the corrected text, with comments on the main changes.</li>
+      </ol>
+      <p class="work-note">I work mainly on weekday evenings and weekends. Your text is not entered into any AI service without your permission. NDAs are welcome.</p>
+      <p class="sample-flag"><a href="mailto:ky.works.jptw@gmail.com?subject=Review%20of%20AI%20translation"><strong>Ask for a quote</strong></a></p>
+    </section>
+  </div>
 </article>
 
 <article class="pane" data-lang="ja" lang="ja" hidden>
@@ -696,6 +743,52 @@ a { color: inherit; }
         <li>制作側の記述には手を入れない。SE・演出指示・タイミング指示は音響／編集の領域として原文を保持。</li>
         <li>初回から用語集を作る。12巻目でも1巻目と同じ声に聞こえる状態を保つため。</li>
       </ul>
+    </section>
+  </div>
+
+  <div class="view" id="ja-services" role="tabpanel" aria-labelledby="tab-services" data-view="services" hidden>
+    <section>
+      <h2 class="sec-label">サービス</h2>
+      <h3 class="work-title">AI翻訳の繁体字中国語チェック</h3>
+      <p class="work-spec">日本語 → 繁体字中国語（台湾）</p>
+      <p class="sample-flag">AIや機械翻訳で中国語版を作ったものの、このまま公開してよいか社内で判断できない。そんな原稿を日本語と照らし合わせ、台湾の読者が自然に読める文章に直します。</p>
+    </section>
+
+    <section class="block">
+      <h2 class="sec-label">対象となる原稿</h2>
+      <ul class="plain">
+        <li>台湾向けのWebサイト、商品ページ、お知らせ</li>
+        <li>ゲーム、マンガ、アプリのテキスト</li>
+        <li>マニュアルやビジネス文書（半導体・建設分野を含む）</li>
+      </ul>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">確認する内容</h2>
+      <ul class="plain">
+        <li>日本語原文との照合による誤訳・訳抜け・余分な訳</li>
+        <li>台湾では違和感のある中国大陸の用語や、簡体字からの変換ミス</li>
+        <li>用語・固有名詞・文体・キャラクターの口調の統一</li>
+        <li>直訳調の硬い表現</li>
+      </ul>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">料金</h2>
+      <dl class="facts">
+        <div><dt>チェック</dt><dd>日本語1文字 3円。誤訳、用語、台湾で使わない表現を修正します。</dd></div>
+        <div><dt>しっかり編集</dt><dd>日本語1文字 5円。チェックの内容に加え、文体や読みやすさまで書き直します。</dd></div>
+        <div><dt>最低料金</dt><dd>1件 5,000円。表示価格が総額で、消費税の加算はありません。</dd></div>
+      </dl>
+      <p class="work-note">AI訳の状態によっては、修正より訳し直しのほうが適していることがあります。その場合は着手前にお伝えし、別途お見積りします。</p>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">ご依頼の流れ</h2>
+      <ol class="plain">
+        <li>日本語原文、中国語訳、掲載先をメールでお送りください。</li>
+        <li>料金と納期をお返事します。ご了承いただいてから着手します。</li>
+        <li>修正済みの原稿に、主な修正理由のコメントを添えて納品します。</li>
+      </ol>
+      <p class="work-note">稼働は平日夜間と土日が中心です。お預かりした原稿を、許可なくAIサービスに入力することはありません。NDAの締結にも対応します。</p>
+      <p class="sample-flag"><a href="mailto:ky.works.jptw@gmail.com?subject=AI%E7%BF%BB%E8%A8%B3%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC"><strong>見積りを依頼する</strong></a></p>
     </section>
   </div>
 </article>
@@ -891,22 +984,68 @@ a { color: inherit; }
       </ul>
     </section>
   </div>
+
+  <div class="view" id="zh-services" role="tabpanel" aria-labelledby="tab-services" data-view="services" hidden>
+    <section>
+      <h2 class="sec-label">服務</h2>
+      <h3 class="work-title">AI 譯文繁體中文審校</h3>
+      <p class="work-spec">日文 → 繁體中文（台灣）</p>
+      <p class="sample-flag">用 AI 或機器翻譯做好了中文版，卻沒有把握能不能直接公開？我會逐句對照日文原文，把譯文改成台灣讀者讀起來自然的中文。</p>
+    </section>
+
+    <section class="block">
+      <h2 class="sec-label">適合的稿件</h2>
+      <ul class="plain">
+        <li>面向台灣的網站、商品頁與公告</li>
+        <li>遊戲、漫畫與 App 文本</li>
+        <li>操作手冊與商務文件（含半導體、建設領域）</li>
+      </ul>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">檢查項目</h2>
+      <ul class="plain">
+        <li>對照日文原文，找出誤譯、漏譯與多譯</li>
+        <li>在台灣讀來突兀的中國用語，以及簡轉繁的錯字</li>
+        <li>術語、專有名詞、文體與角色口吻是否一致</li>
+        <li>生硬的直譯句</li>
+      </ul>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">費用</h2>
+      <dl class="facts">
+        <div><dt>基本審校</dt><dd>日文每字 3 日圓。修正誤譯、術語與不符合台灣習慣的用語。</dd></div>
+        <div><dt>完整潤稿</dt><dd>日文每字 5 日圓。除基本審校外，連同語氣與通順度一併改寫。</dd></div>
+        <div><dt>最低費用</dt><dd>每件 5,000 日圓。標示價格即為總額，不另加消費稅。</dd></div>
+      </dl>
+      <p class="work-note">如果 AI 譯文的狀況不適合修改，我會在開工前告知，並另外提供重新翻譯的報價。</p>
+    </section>
+    <section class="block">
+      <h2 class="sec-label">委託流程</h2>
+      <ol class="plain">
+        <li>請將日文原文、中文譯文與刊登位置寄到我的信箱。</li>
+        <li>我會回覆費用與交期，您同意後才開始作業。</li>
+        <li>交付修改後的稿件，並以註解說明主要修改的理由。</li>
+      </ol>
+      <p class="work-note">作業時間以平日晚間及週末為主。未經同意，不會將您的稿件輸入任何 AI 服務。可配合簽署 NDA。</p>
+      <p class="sample-flag"><a href="mailto:ky.works.jptw@gmail.com?subject=AI%20%E8%AD%AF%E6%96%87%E5%AF%A9%E6%A0%A1%E8%A9%A2%E5%83%B9"><strong>來信詢價</strong></a></p>
+    </section>
+  </div>
 </article>
 
 </main>
 <script>
 (function () {
   var LANGS = ["en", "ja", "zh"];
-  var VIEWS = ["resume", "portfolio"];
+  var VIEWS = ["resume", "portfolio", "services"];
   var langButtons = Array.prototype.slice.call(document.querySelectorAll("[data-set-lang]"));
   var viewButtons = Array.prototype.slice.call(document.querySelectorAll("[data-set-view]"));
   var panes = Array.prototype.slice.call(document.querySelectorAll(".pane"));
   var live = document.getElementById("live");
   var skip = document.querySelector(".skip");
   var titles = {
-    en: { resume: "Kuo Yuwen — Japanese → Chinese Translator", portfolio: "Kuo Yuwen — Portfolio" },
-    ja: { resume: "郭毓雯 — 日中翻訳・通訳", portfolio: "郭毓雯 — 作品集" },
-    zh: { resume: "郭毓雯 — 日中翻譯・口譯", portfolio: "郭毓雯 — 作品集" }
+    en: { resume: "Kuo Yuwen — Japanese → Chinese Translator", portfolio: "Kuo Yuwen — Portfolio", services: "Kuo Yuwen — Services" },
+    ja: { resume: "郭毓雯 — 日中翻訳・通訳", portfolio: "郭毓雯 — 作品集", services: "郭毓雯 — サービス" },
+    zh: { resume: "郭毓雯 — 日中翻譯・口譯", portfolio: "郭毓雯 — 作品集", services: "郭毓雯 — 服務" }
   };
   var descriptions = {
     en: "Kuo Yuwen (郭毓雯), Japanese to Chinese translator and interpreter in Kumamoto. Manga, games, and technical interpreting.",
@@ -914,9 +1053,9 @@ a { color: inherit; }
     zh: "郭毓雯（Kuo Yuwen），日文→中文翻譯與口譯。熊本。漫畫、遊戲與技術口譯。"
   };
   var announced = {
-    en: { resume: "English resume", portfolio: "English portfolio" },
-    ja: { resume: "日本語の経歴", portfolio: "日本語の作品集" },
-    zh: { resume: "繁體中文經歷", portfolio: "繁體中文作品集" }
+    en: { resume: "English resume", portfolio: "English portfolio", services: "English services" },
+    ja: { resume: "日本語の経歴", portfolio: "日本語の作品集", services: "日本語のサービス" },
+    zh: { resume: "繁體中文經歷", portfolio: "繁體中文作品集", services: "繁體中文服務" }
   };
   var htmlLang = { en: "en", ja: "ja", zh: "zh-Hant" };
   var state = { lang: "en", view: "resume" };
